@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "obfuscater"
+version = "1.1.0"
+description = "Replace target words with generated English words, preserving case and numbers"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+dependencies = [
+    "faker>=20.0.0",
+]
+authors = [
+    { name = "redops" },
+]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Environment :: Console",
+    "Topic :: Utilities",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/redops/obfuscater"
+Repository = "https://github.com/redops/obfuscater"
+
+[project.scripts]
+obfuscater = "obfuscater.main:main"
